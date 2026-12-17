@@ -1,0 +1,14 @@
+{
+  "name": "@jordilopez/project-brain",
+  "version": "0.1.0",
+  "description": "A portable, Git-versioned project knowledge Brain initialized with a Pi skill.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
