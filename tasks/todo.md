@@ -6,7 +6,7 @@ Before implementation: obtain plan approval and explicit authorization for the G
 
 ## Phase 1 — Usable first run
 
-- [ ] **Task 1: Initialize a fresh Brain through Pi**
+- [x] **Task 1: Initialize a fresh Brain through Pi**
   - **Dependencies:** None.
   - **Acceptance:** Install the local package and discover `/skill:project-brain`; from a fresh Git fixture's subdirectory, preview the exact full layout and root `AGENTS.md` reference without writing, then create only approved files on confirmation. Initial indexes and log link correctly; no project facts or ADR are invented. README explains installation, invocation, and scope.
   - **Verification:** RED: in a scratch Pi profile attempt local package discovery before the skill exists and observe that it is unavailable. GREEN: install the local package; run the fresh-fixture scenario from `SPEC.md`, checking Git status and file contents before and after approval. Also decline a preview and verify no writes. Re-run all scenarios implemented so far. Build: none; verify Pi discovery instead.
