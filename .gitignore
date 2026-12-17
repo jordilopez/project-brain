@@ -1,0 +1,8 @@
+# Local Herdr review transcripts and runtime state
+/.pi
+
+# Local environment and operating system files
+.env
+.env.*
+!.env.example
+.DS_Store
